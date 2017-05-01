@@ -8,3 +8,4 @@ Do you use Botkit at your company? Add a link below!
 * [Sharethrough](https://sharethrough.com/)
 * [Totango](https://www.totango.com/this-is-zoe/)
 * [Dashbot](https://www.dashbot.io/sdk/slack/botkit)
+* [Pulsar](http://www.pulsar.ai/)
