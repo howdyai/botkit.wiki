@@ -8,4 +8,5 @@ Do you use Botkit at your company? Add a link below!
 * [PayPal](https://developer.paypal.com/docs/api/service-integrations/slack-bot/)
 * [Pulsar](http://www.pulsar.ai/)
 * [Sharethrough](https://sharethrough.com/)
+* [SparkPost](https://www.sparkpost.com)
 * [Totango](https://www.totango.com/this-is-zoe/)
