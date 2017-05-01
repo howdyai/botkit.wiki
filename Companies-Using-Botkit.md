@@ -14,4 +14,4 @@ Do you use Botkit at your company? Add a link below!
 * [Admiral AI](http://www.admiral.ai/)
 * [Dorm Room Fund](http://drf.vc)
 * [Papio - Foosball Bot for Slack](https://www.papio.chat)
-* [Pingpad] (https://pingpad.net)
+* [Pingpad](https://pingpad.net)
