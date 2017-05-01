@@ -1,6 +1,9 @@
 Do you use Botkit at your company? Add a link below!
 
-* [Howdy](http://howdy.ai)
 * [Captain Feedback](http://getcaptainfeedback.com)
+
+* [Howdy](http://howdy.ai)
+* [IBM Watson](https://www.ibm.com/watson/how-to-build-a-chatbot/)
 * [Gratify](https://gratify.chat)
+* [PayPal](https://developer.paypal.com/docs/api/service-integrations/slack-bot/)
 * [Totango](https://www.totango.com/this-is-zoe/)
