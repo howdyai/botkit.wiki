@@ -11,3 +11,4 @@ Do you use Botkit at your company? Add a link below!
 * [Sharethrough](https://sharethrough.com/)
 * [SparkPost](https://www.sparkpost.com)
 * [Totango](https://www.totango.com/this-is-zoe/)
+* [Admiral AI](http://www.admiral.ai/)
