@@ -1,6 +1,9 @@
 Do you use Botkit at your company? Add a link below!
 
+* [Admiral AI](http://www.admiral.ai/)
+* [BubbleCRM](http://www.bubblecrm.com)
 * [Captain Feedback](http://getcaptainfeedback.com)
+* [Concur](https://concurlabs.com/projects/slack.html)
 * [Dashbot](https://www.dashbot.io/sdk/slack/botkit)
 * [Gratify](https://gratify.chat)
 * [Howdy](http://howdy.ai)
@@ -11,9 +14,7 @@ Do you use Botkit at your company? Add a link below!
 * [Sharethrough](https://sharethrough.com/)
 * [SparkPost](https://www.sparkpost.com)
 * [Totango](https://www.totango.com/this-is-zoe/)
-* [Admiral AI](http://www.admiral.ai/)
 * [Dorm Room Fund](http://drf.vc)
 * [Papio - Foosball Bot for Slack](https://www.papio.chat)
 * [Pingpad](https://pingpad.net)
 * [Newsfusion - Push For Slack](https://www.newsfusion.com/pushbot)
-* [BubbleCRM](http://www.bubblecrm.com)
