@@ -5,6 +5,7 @@ Do you use Botkit at your company? Add a link below!
 * [Captain Feedback](http://getcaptainfeedback.com)
 * [Concur](https://concurlabs.com/projects/slack.html)
 * [Dashbot](https://www.dashbot.io/sdk/slack/botkit)
+* [Flexbot](http://flexbot.ai/)
 * [Gratify](https://gratify.chat)
 * [Howdy](http://howdy.ai)
 * [IBM Watson](https://www.ibm.com/watson/how-to-build-a-chatbot/)
