@@ -18,3 +18,4 @@ Do you use Botkit at your company? Add a link below!
 * [Papio - Foosball Bot for Slack](https://www.papio.chat)
 * [Pingpad](https://pingpad.net)
 * [Newsfusion - Push For Slack](https://www.newsfusion.com/pushbot)
+* [Ticket Evolution](http://ticketevolution.com/)
