@@ -8,6 +8,7 @@ Do you use Botkit at your company? Add a link below!
 * [Dashbot](https://www.dashbot.io/sdk/slack/botkit)
 * [Flexbot](http://flexbot.ai/)
 * [Gratify](https://gratify.chat)
+* [Harvard Business Review](https://hbr.org/hbr-bot-for-slack)
 * [Howdy](http://howdy.ai)
 * [IBM Watson](https://www.ibm.com/watson/how-to-build-a-chatbot/)
 * [Obie](http://obie.ai)
