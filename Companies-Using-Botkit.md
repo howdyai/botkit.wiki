@@ -24,3 +24,4 @@ Do you use Botkit at your company? Add a link below!
 * [Standupbot](https://standupbot.com/?ref=howdy_wiki)
 * [Newsfusion - Push For Slack](https://www.newsfusion.com/pushbot)
 * [Ticket Evolution](http://ticketevolution.com/)
+* [GSIUXD UXbot](https://github.com/abinashmohanty/botkit-heroku)
