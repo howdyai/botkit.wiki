@@ -1,7 +1,7 @@
 Do you use Botkit at your company? Add a link below!
 
 * [Admiral AI](http://www.admiral.ai/)
-* [BubbleCRM](http://www.bubblecrm.com)
+* [BubbleIQ](http://www.bubbleiq.com)
 * [Captain Feedback](http://getcaptainfeedback.com)
 * [Cisco](https://github.com/CiscoDevNet/botkit-ciscospark-samples)
 * [Concur](https://concurlabs.com/projects/slack.html)
