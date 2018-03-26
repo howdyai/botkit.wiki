@@ -16,6 +16,7 @@ Do you use Botkit at your company? Add a link below!
 * [PayPal](https://developer.paypal.com/docs/api/service-integrations/slack-bot/)
 * [Pulsar.ai](http://www.pulsar.ai/)
 * [SparkPost](https://www.sparkpost.com)
+* [Zalando Bot - Official](http://m.me/zalandobot)
 * [Zoe by Totango](https://www.totango.com/this-is-zoe/)
 * [Papio - Foosball Bot for Slack](https://www.papio.chat)
 * [Pingpad](https://pingpad.net)
