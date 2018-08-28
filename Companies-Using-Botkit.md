@@ -25,5 +25,7 @@ Do you use Botkit at your company? Add a link below!
 * [Newsfusion - Push For Slack](https://www.newsfusion.com/pushbot)
 * [Ticket Evolution](http://ticketevolution.com/)
 * [GSIUXD UXbot](https://github.com/abinashmohanty/botkit-heroku)
+* [zauberware technologies](https://www.zauberware.com)
+* [Lenzio](https://www.lenzio.de)
 
 Add yourself!!
